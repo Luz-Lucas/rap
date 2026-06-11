@@ -1,0 +1,99 @@
+.footer {
+  padding-top: var(--section-pad);
+  padding-bottom: 2.5rem;
+}
+
+.epitaph {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(2.4rem, 6.5vw, 5rem);
+  line-height: 1.05;
+  letter-spacing: 0.005em;
+}
+
+.dot {
+  color: var(--bronze);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+  border-top: 1px solid var(--line-strong);
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.wordmark {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.42em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.tagline {
+  max-width: 32ch;
+  font-size: 0.8rem;
+  line-height: 1.75;
+  color: var(--ink-dim);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.link {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink-dim);
+  width: fit-content;
+  transition: color 0.3s ease;
+}
+
+.link:hover {
+  color: var(--bronze);
+}
+
+.meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.legal {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--line);
+  margin-top: clamp(3rem, 6vw, 5rem);
+  padding-top: 1.5rem;
+  font-size: 0.72rem;
+  color: var(--ink-faint);
+}
+
+.type {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 760px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

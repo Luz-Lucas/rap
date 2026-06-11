@@ -1,0 +1,12 @@
+.section {
+  padding-block: var(--section-pad);
+  background:
+    radial-gradient(80% 55% at 100% 0%, rgba(176, 140, 90, 0.05), transparent 55%),
+    var(--bg-raised);
+  border-block: 1px solid var(--line);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+}

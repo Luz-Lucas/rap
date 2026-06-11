@@ -1,0 +1,69 @@
+.block {
+  position: relative;
+  max-width: 56rem;
+  padding-left: clamp(2rem, 5vw, 4.5rem);
+}
+
+.block.right {
+  margin-left: auto;
+  text-align: right;
+  padding-left: 0;
+  padding-right: clamp(2rem, 5vw, 4.5rem);
+}
+
+.glyph {
+  position: absolute;
+  top: -0.18em;
+  left: 0;
+  font-family: var(--font-serif);
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  line-height: 1;
+  color: var(--bronze);
+  opacity: 0.85;
+}
+
+.block.right .glyph {
+  left: auto;
+  right: 0;
+}
+
+.text {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(1.7rem, 4.2vw, 3.1rem);
+  line-height: 1.25;
+  letter-spacing: 0.005em;
+  color: var(--ink);
+}
+
+.footer {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  margin-top: 1.75rem;
+}
+
+.block.right .footer {
+  justify-content: flex-end;
+}
+
+.author {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.author::before {
+  content: '— ';
+  color: var(--bronze);
+}
+
+.source {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-faint);
+}

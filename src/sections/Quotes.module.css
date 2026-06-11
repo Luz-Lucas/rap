@@ -1,0 +1,18 @@
+.section {
+  padding-block: var(--section-pad);
+  background:
+    radial-gradient(70% 50% at 0% 50%, rgba(176, 140, 90, 0.05), transparent 60%),
+    var(--bg-raised);
+  border-block: 1px solid var(--line);
+}
+
+.label {
+  color: var(--bronze);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(5rem, 10vw, 8.5rem);
+  margin-top: clamp(4rem, 8vw, 7rem);
+}

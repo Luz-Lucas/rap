@@ -1,0 +1,40 @@
+import type { Artist } from './types'
+
+export const artists: Artist[] = [
+  {
+    id: 'tupac',
+    index: '01',
+    name: '2Pac',
+    alias: 'The Poet',
+    monogram: 'PAC',
+    years: '1971 — 1996',
+    coast: 'West Coast',
+    bio: 'Tupac Shakur turned street reportage into scripture. After his death in 1996, an unmatched posthumous catalogue kept his voice at the center of rap throughout the 2000s — a ghost the decade could not stop quoting.',
+    mark: 'Seven posthumous albums — five reached the Billboard top ten.',
+    tone: '#b08c5a',
+  },
+  {
+    id: 'biggie',
+    index: '02',
+    name: 'The Notorious B.I.G.',
+    alias: 'The Storyteller',
+    monogram: 'BIG',
+    years: '1972 — 1997',
+    coast: 'East Coast',
+    bio: 'Christopher Wallace compressed whole films into single verses. Life After Death, released sixteen days after his murder, became the narrative blueprint every New York rapper of the 2000s measured himself against.',
+    mark: 'Life After Death — certified Diamond by the RIAA.',
+    tone: '#8f8f99',
+  },
+  {
+    id: 'eminem',
+    index: '03',
+    name: 'Eminem',
+    alias: 'The Outsider',
+    monogram: 'EM',
+    years: '1972 —',
+    coast: 'Midwest',
+    bio: 'Marshall Mathers inherited the weight of two fallen icons and carried rap into total mainstream dominance. Technical, furious and self-lacerating, he was the best-selling artist of the 2000s in any genre.',
+    mark: 'Best-selling artist of the decade — any genre, worldwide.',
+    tone: '#a39a82',
+  },
+]

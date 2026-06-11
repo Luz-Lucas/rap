@@ -1,0 +1,119 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--line);
+  background: var(--bg-raised);
+  transition: border-color 0.45s ease;
+}
+
+.card:hover {
+  border-color: var(--line-strong);
+}
+
+/* abstract duotone "portrait" — typographic, no photography */
+.portrait {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(120% 85% at 75% 12%, color-mix(in srgb, var(--tone) 22%, transparent), transparent 58%),
+    radial-gradient(90% 70% at 15% 95%, color-mix(in srgb, var(--tone) 10%, transparent), transparent 55%),
+    linear-gradient(165deg, #1b1a18 0%, #0c0c0d 72%);
+  border-bottom: 1px solid var(--line);
+}
+
+.monogram {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(5.5rem, 11vw, 9rem);
+  line-height: 1;
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(236, 231, 221, 0.3);
+  user-select: none;
+  transition:
+    color 0.6s ease,
+    -webkit-text-stroke-color 0.6s ease,
+    transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.card:hover .monogram {
+  color: var(--tone);
+  -webkit-text-stroke-color: transparent;
+  transform: scale(1.04);
+}
+
+.serial {
+  position: absolute;
+  top: 1.1rem;
+  left: 1.25rem;
+}
+
+.coast {
+  position: absolute;
+  bottom: 1.25rem;
+  right: 1.1rem;
+  writing-mode: vertical-rl;
+  color: var(--ink-faint);
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+}
+
+.nameRow {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(1.35rem, 2vw, 1.7rem);
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+
+.years {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  color: var(--ink-faint);
+  white-space: nowrap;
+}
+
+.alias {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--bronze);
+  margin-top: 0.55rem;
+}
+
+.bio {
+  font-size: 0.85rem;
+  line-height: 1.75;
+  color: var(--ink-dim);
+  margin-top: 1.25rem;
+}
+
+.mark {
+  margin-top: auto;
+  padding-top: 1.5rem;
+  font-size: 0.74rem;
+  line-height: 1.6;
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+}
+
+.bio + .mark {
+  margin-top: 1.5rem;
+}
